@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "proofs": [
+    {
+      "name": "cap_never_exceeds_remaining_paid",
+      "passed": true,
+      "detail": "Proved unsat for refund > paid - already_refunded or refund < 0."
+    },
+    {
+      "name": "kit_proration_conservation",
+      "passed": true,
+      "detail": "Proved kit part shares sum exactly to kit_price."
+    }
+  ]
+}

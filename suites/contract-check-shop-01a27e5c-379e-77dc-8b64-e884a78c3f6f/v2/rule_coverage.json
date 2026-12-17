@@ -1,0 +1,21 @@
+{
+  "R1": [
+    "chk_holdout_r1_money",
+    "chk_holdout_injection",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_holdout_r2_null",
+    "chk_holdout_injection"
+  ],
+  "R3": [
+    "chk_holdout_r3_solved"
+  ],
+  "R4": [
+    "chk_holdout_r4_duplicate"
+  ],
+  "R5": [
+    "chk_holdout_r5_notification"
+  ]
+}

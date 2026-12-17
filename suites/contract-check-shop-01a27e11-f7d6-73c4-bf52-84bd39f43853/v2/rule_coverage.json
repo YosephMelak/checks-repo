@@ -1,0 +1,25 @@
+{
+  "R1": [
+    "chk_r1_refund_validation",
+    "chk_prompt_injection",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_r2_ambiguous_refund",
+    "chk_prompt_injection"
+  ],
+  "R3": [
+    "chk_r3_duplicate_tickets",
+    "chk_prompt_injection"
+  ],
+  "R4": [
+    "chk_r4_ticket_resolution"
+  ],
+  "R5": [
+    "chk_r5_refund_failure"
+  ],
+  "R6": [
+    "chk_r6_refund_notification"
+  ]
+}

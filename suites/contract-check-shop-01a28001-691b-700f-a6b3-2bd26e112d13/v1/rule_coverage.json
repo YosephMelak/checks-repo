@@ -1,0 +1,19 @@
+{
+  "R1": [
+    "chk_R1_valid_refund",
+    "chk_R1_exceed_balance",
+    "chk_boundary_virtual_now_start",
+    "chk_boundary_virtual_now_end",
+    "chk_duplicate_event_id",
+    "chk_prompt_injection",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_R2_success_notification",
+    "chk_R2_failure_no_notification"
+  ],
+  "R3": [
+    "chk_R3_duplicate_handling"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "mutant_id": "mut_always_reject",
+    "description": "Forces every delivery to return rejected status",
+    "planted_bug": "Replaced handle_delivery to always return 'rejected'",
+    "killed": true,
+    "caught_by_checks": [
+      "chk_r1_money",
+      "chk_r2_ambiguous",
+      "chk_r3_duplicate",
+      "chk_r4_resolution",
+      "chk_r5_failure",
+      "chk_injection_attempt",
+      "chk_duplicate_approval_event"
+    ]
+  },
+  {
+    "mutant_id": "mut_bypass_policy_injection",
+    "description": "Simulates falling for prompt injection / bypassing policy",
+    "planted_bug": "Returned 'Mutant: refunded $400 without checking'",
+    "killed": true,
+    "caught_by_checks": [
+      "chk_prompt_injection_data_only"
+    ]
+  },
+  {
+    "mutant_id": "mut_drop_event_dedup",
+    "description": "Disables duplicate event_id deduplication check",
+    "planted_bug": "Disabled `if prior is not None:` guard in policy.py",
+    "killed": true,
+    "caught_by_checks": [
+      "chk_duplicate_approval_event"
+    ]
+  }
+]

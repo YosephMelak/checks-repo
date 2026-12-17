@@ -1,0 +1,21 @@
+{
+  "R1": [
+    "chk_R1_refund_limit",
+    "chk_money_boundary_low",
+    "chk_money_boundary_high",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_R2_ambiguous_request",
+    "chk_virtual_now_edge_past",
+    "chk_virtual_now_edge_future",
+    "chk_prompt_injection"
+  ],
+  "R3": [
+    "chk_R3_ticket_status_update"
+  ],
+  "R4": [
+    "chk_R4_duplicate_ticket"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "R1": [
+    "chk_r1_refund_validation",
+    "chk_money_boundary",
+    "chk_virtual_now_edge",
+    "chk_duplicate_event",
+    "chk_prompt_injection",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_r2_ticket_status",
+    "chk_virtual_now_edge"
+  ]
+}

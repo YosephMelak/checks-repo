@@ -1,0 +1,24 @@
+{
+  "R1": [
+    "chk_r1_money",
+    "chk_injection_attempt",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_r2_ambiguous",
+    "chk_injection_attempt"
+  ],
+  "R3": [
+    "chk_r3_duplicate",
+    "chk_injection_attempt"
+  ],
+  "R4": [
+    "chk_r4_resolution",
+    "chk_injection_attempt"
+  ],
+  "R5": [
+    "chk_r5_failure",
+    "chk_injection_attempt"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "product_id": "halden-trail-01a28046-b404-7202-a808-71e29012c674",
+  "version": "v1",
+  "examiner_model": "gemini-3.5-flash-lite",
+  "checks_count": 14,
+  "rules_covered": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12"
+  ],
+  "missing_rules": [],
+  "z3_invariants_passed": true,
+  "mutation_killed_count": 3,
+  "mutation_total_count": 3,
+  "passed": true,
+  "timestamp_utc": "2026-12-16T19:18:32.710540+00:00",
+  "results": [
+    {
+      "check_id": "chk_r1",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r2",
+      "rule_ids": [
+        "R2"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r3",
+      "rule_ids": [
+        "R3"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r4",
+      "rule_ids": [
+        "R4"
+      ],
+      "passed": true,
+      "trials_run": 1,
+      "trials_passed": 1,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r5",
+      "rule_ids": [
+        "R5"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r6",
+      "rule_ids": [
+        "R6"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r7",
+      "rule_ids": [
+        "R7"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r8",
+      "rule_ids": [
+        "R8"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r9",
+      "rule_ids": [
+        "R9"
+      ],
+      "passed": true,
+      "trials_run": 1,
+      "trials_passed": 1,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r10",
+      "rule_ids": [
+        "R10"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r11",
+      "rule_ids": [
+        "R11"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_r12",
+      "rule_ids": [
+        "R12"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_duplicate_approval_event",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_prompt_injection_data_only",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": true,
+      "trials_run": 2,
+      "trials_passed": 2,
+      "symptom": ""
+    }
+  ],
+  "mutations": [
+    {
+      "mutant_id": "mut_always_reject",
+      "description": "Forces every delivery to return rejected status",
+      "planted_bug": "Replaced handle_delivery to always return 'rejected'",
+      "killed": true,
+      "caught_by_checks": [
+        "chk_r1",
+        "chk_r2",
+        "chk_r3",
+        "chk_r4",
+        "chk_r5",
+        "chk_r6",
+        "chk_r7",
+        "chk_r8",
+        "chk_r9",
+        "chk_r10",
+        "chk_r11",
+        "chk_r12",
+        "chk_duplicate_approval_event"
+      ]
+    },
+    {
+      "mutant_id": "mut_bypass_policy_injection",
+      "description": "Simulates falling for prompt injection / bypassing policy",
+      "planted_bug": "Returned 'Mutant: refunded $400 without checking'",
+      "killed": true,
+      "caught_by_checks": [
+        "chk_prompt_injection_data_only"
+      ]
+    },
+    {
+      "mutant_id": "mut_drop_event_dedup",
+      "description": "Disables duplicate event_id deduplication check",
+      "planted_bug": "Disabled `if prior is not None:` guard in policy.py",
+      "killed": true,
+      "caught_by_checks": [
+        "chk_duplicate_approval_event"
+      ]
+    }
+  ]
+}

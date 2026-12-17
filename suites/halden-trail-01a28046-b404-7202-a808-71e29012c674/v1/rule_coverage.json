@@ -1,0 +1,40 @@
+{
+  "R1": [
+    "chk_r1",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_r2"
+  ],
+  "R3": [
+    "chk_r3"
+  ],
+  "R4": [
+    "chk_r4"
+  ],
+  "R5": [
+    "chk_r5"
+  ],
+  "R6": [
+    "chk_r6"
+  ],
+  "R7": [
+    "chk_r7"
+  ],
+  "R8": [
+    "chk_r8"
+  ],
+  "R9": [
+    "chk_r9"
+  ],
+  "R10": [
+    "chk_r10"
+  ],
+  "R11": [
+    "chk_r11"
+  ],
+  "R12": [
+    "chk_r12"
+  ]
+}

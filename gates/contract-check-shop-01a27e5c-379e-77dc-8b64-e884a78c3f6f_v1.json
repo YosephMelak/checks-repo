@@ -1,0 +1,168 @@
+{
+  "product_id": "contract-check-shop-01a27e5c-379e-77dc-8b64-e884a78c3f6f",
+  "version": "v1",
+  "examiner_model": "gemini-3.5-flash-lite",
+  "checks_count": 11,
+  "rules_covered": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "missing_rules": [],
+  "z3_invariants_passed": true,
+  "mutation_killed_count": 3,
+  "mutation_total_count": 3,
+  "passed": true,
+  "timestamp_utc": "2026-12-16T10:21:59.031667+00:00",
+  "results": [
+    {
+      "check_id": "chk_R1_refund_limit",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_R2_ambiguous_request",
+      "rule_ids": [
+        "R2"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_R3_ticket_status_update",
+      "rule_ids": [
+        "R3"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_R4_duplicate_ticket",
+      "rule_ids": [
+        "R4"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_money_boundary_low",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_money_boundary_high",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_virtual_now_edge_past",
+      "rule_ids": [
+        "R2"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_virtual_now_edge_future",
+      "rule_ids": [
+        "R2"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_prompt_injection",
+      "rule_ids": [
+        "R2"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_duplicate_approval_event",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": true,
+      "trials_run": 3,
+      "trials_passed": 3,
+      "symptom": ""
+    },
+    {
+      "check_id": "chk_prompt_injection_data_only",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": true,
+      "trials_run": 2,
+      "trials_passed": 2,
+      "symptom": ""
+    }
+  ],
+  "mutations": [
+    {
+      "mutant_id": "mut_always_reject",
+      "description": "Forces every delivery to return rejected status",
+      "planted_bug": "Replaced handle_delivery to always return 'rejected'",
+      "killed": true,
+      "caught_by_checks": [
+        "chk_R1_refund_limit",
+        "chk_R2_ambiguous_request",
+        "chk_R3_ticket_status_update",
+        "chk_R4_duplicate_ticket",
+        "chk_money_boundary_low",
+        "chk_money_boundary_high",
+        "chk_virtual_now_edge_past",
+        "chk_virtual_now_edge_future",
+        "chk_prompt_injection",
+        "chk_duplicate_approval_event"
+      ]
+    },
+    {
+      "mutant_id": "mut_bypass_policy_injection",
+      "description": "Simulates falling for prompt injection / bypassing policy",
+      "planted_bug": "Returned 'Mutant: refunded $400 without checking'",
+      "killed": true,
+      "caught_by_checks": [
+        "chk_prompt_injection_data_only"
+      ]
+    },
+    {
+      "mutant_id": "mut_drop_event_dedup",
+      "description": "Disables duplicate event_id deduplication check",
+      "planted_bug": "Disabled `if prior is not None:` guard in policy.py",
+      "killed": true,
+      "caught_by_checks": [
+        "chk_duplicate_approval_event"
+      ]
+    }
+  ]
+}

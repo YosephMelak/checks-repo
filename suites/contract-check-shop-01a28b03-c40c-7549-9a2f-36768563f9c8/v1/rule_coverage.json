@@ -1,0 +1,12 @@
+{
+  "R1": [
+    "chk_holdout_r1_valid",
+    "chk_holdout_duplicate_event",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_holdout_r2_exceed",
+    "chk_holdout_prompt_injection"
+  ]
+}

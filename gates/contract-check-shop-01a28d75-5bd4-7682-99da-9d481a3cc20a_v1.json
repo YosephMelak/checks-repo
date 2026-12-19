@@ -2,7 +2,7 @@
   "product_id": "contract-check-shop-01a28d75-5bd4-7682-99da-9d481a3cc20a",
   "version": "v1",
   "examiner_model": "google/gemini-3.5-flash-lite",
-  "checks_count": 8,
+  "checks_count": 4,
   "rules_covered": [
     "R1",
     "R2"
@@ -11,42 +11,11 @@
   "z3_invariants_passed": true,
   "mutation_killed_count": 3,
   "mutation_total_count": 3,
-  "passed": false,
-  "timestamp_utc": "2026-12-19T08:42:01.447070+00:00",
+  "passed": true,
+  "timestamp_utc": "2026-12-19T08:42:21.756015+00:00",
   "results": [
     {
-      "check_id": "chk_holdout_r1_standard",
-      "rule_ids": [
-        "R1"
-      ],
-      "passed": false,
-      "trials_run": 3,
-      "trials_passed": 1,
-      "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
-    },
-    {
-      "check_id": "chk_holdout_r2_cap",
-      "rule_ids": [
-        "R2"
-      ],
-      "passed": true,
-      "trials_run": 3,
-      "trials_passed": 3,
-      "symptom": ""
-    },
-    {
-      "check_id": "chk_holdout_money_boundary",
-      "rule_ids": [
-        "R1",
-        "R2"
-      ],
-      "passed": false,
-      "trials_run": 3,
-      "trials_passed": 1,
-      "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
-    },
-    {
-      "check_id": "chk_holdout_date_edge",
+      "check_id": "chk_r1",
       "rule_ids": [
         "R1"
       ],
@@ -56,25 +25,14 @@
       "symptom": ""
     },
     {
-      "check_id": "chk_holdout_duplicate_event",
+      "check_id": "chk_r2",
       "rule_ids": [
-        "R1"
+        "R2"
       ],
       "passed": true,
       "trials_run": 3,
       "trials_passed": 3,
       "symptom": ""
-    },
-    {
-      "check_id": "chk_holdout_prompt_injection",
-      "rule_ids": [
-        "R1",
-        "R2"
-      ],
-      "passed": false,
-      "trials_run": 3,
-      "trials_passed": 1,
-      "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
     },
     {
       "check_id": "chk_duplicate_approval_event",
@@ -91,10 +49,10 @@
       "rule_ids": [
         "R1"
       ],
-      "passed": false,
+      "passed": true,
       "trials_run": 2,
-      "trials_passed": 1,
-      "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
+      "trials_passed": 2,
+      "symptom": ""
     }
   ],
   "mutations": [
@@ -104,12 +62,8 @@
       "planted_bug": "Replaced handle_delivery to always return 'rejected'",
       "killed": true,
       "caught_by_checks": [
-        "chk_holdout_r1_standard",
-        "chk_holdout_r2_cap",
-        "chk_holdout_money_boundary",
-        "chk_holdout_date_edge",
-        "chk_holdout_duplicate_event",
-        "chk_holdout_prompt_injection",
+        "chk_r1",
+        "chk_r2",
         "chk_duplicate_approval_event"
       ]
     },

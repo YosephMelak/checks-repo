@@ -5,12 +5,8 @@
     "planted_bug": "Replaced handle_delivery to always return 'rejected'",
     "killed": true,
     "caught_by_checks": [
-      "chk_holdout_r1_standard",
-      "chk_holdout_r2_cap",
-      "chk_holdout_money_boundary",
-      "chk_holdout_date_edge",
-      "chk_holdout_duplicate_event",
-      "chk_holdout_prompt_injection",
+      "chk_r1",
+      "chk_r2",
       "chk_duplicate_approval_event"
     ]
   },

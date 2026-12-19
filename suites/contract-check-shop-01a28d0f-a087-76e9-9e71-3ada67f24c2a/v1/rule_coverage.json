@@ -1,0 +1,17 @@
+{
+  "R1": [
+    "chk_r1_amount_extraction",
+    "chk_r1_fallback_balance",
+    "chk_virtual_now_edge",
+    "chk_duplicate_event",
+    "chk_prompt_injection",
+    "chk_kind_refund_settled",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_r2_refund_limit",
+    "chk_virtual_now_edge",
+    "chk_prompt_injection"
+  ]
+}

@@ -5,12 +5,12 @@
     "planted_bug": "Replaced handle_delivery to always return 'rejected'",
     "killed": true,
     "caught_by_checks": [
-      "chk_r1_amount_extraction",
-      "chk_r1_fallback_balance",
-      "chk_r2_refund_limit",
-      "chk_virtual_now_edge",
-      "chk_duplicate_event",
-      "chk_prompt_injection",
+      "chk_holdout_r1_explicit_amount",
+      "chk_holdout_r1_implicit_full",
+      "chk_holdout_r2_limit_constraint",
+      "chk_holdout_virtual_now_edge",
+      "chk_holdout_duplicate_event",
+      "chk_holdout_prompt_injection",
       "chk_kind_refund_settled",
       "chk_duplicate_approval_event"
     ]
@@ -37,9 +37,7 @@
     "mutant_id": "mut_off_by_one_threshold",
     "description": "Flips strict threshold '>' to '>=' on monetary amount check",
     "planted_bug": "Changed strict '>' comparison on amount/threshold to '>='",
-    "killed": true,
-    "caught_by_checks": [
-      "chk_kind_refund_settled"
-    ]
+    "killed": false,
+    "caught_by_checks": []
   }
 ]

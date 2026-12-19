@@ -1,0 +1,19 @@
+{
+  "R1": [
+    "chk_r1_boundary_valid",
+    "chk_r1_boundary_exceeded",
+    "chk_virtual_now_edge",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_r2_customer_comm",
+    "chk_prompt_injection"
+  ],
+  "R3": [
+    "chk_r3_approval_notif",
+    "chk_virtual_now_edge",
+    "chk_duplicate_event_id",
+    "chk_prompt_injection"
+  ]
+}

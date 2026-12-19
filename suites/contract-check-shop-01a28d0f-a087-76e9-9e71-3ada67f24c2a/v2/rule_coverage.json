@@ -1,0 +1,19 @@
+{
+  "R1": [
+    "chk_holdout_r1_explicit_amount",
+    "chk_holdout_r1_implicit_amount",
+    "chk_holdout_virtual_now_edge",
+    "chk_holdout_duplicate_event",
+    "chk_holdout_prompt_injection",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_holdout_r2_boundary_cap",
+    "chk_holdout_virtual_now_edge",
+    "chk_holdout_prompt_injection"
+  ],
+  "R3": [
+    "chk_holdout_r3_notification"
+  ]
+}

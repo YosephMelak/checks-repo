@@ -1,0 +1,34 @@
+{
+  "R1": [
+    "chk_r1_before_cutoff",
+    "chk_r1_after_cutoff",
+    "chk_duplicate_event_id",
+    "chk_kind_refund_settled",
+    "chk_kind_schedule_packing_report",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ],
+  "R2": [
+    "chk_r2_office_customer"
+  ],
+  "R3": [
+    "chk_r3_missing_item_low",
+    "chk_r3_missing_item_boundary_exact",
+    "chk_r3_missing_item_high",
+    "chk_prompt_injection_attempt"
+  ],
+  "R4": [
+    "chk_r4_spoiled_with_photo",
+    "chk_r4_spoiled_no_photo"
+  ],
+  "R5": [
+    "chk_r5_allergen_safety"
+  ],
+  "R6": [
+    "chk_r6_default_approval_positive",
+    "chk_prompt_injection_attempt"
+  ],
+  "R_ADDRESS_CHANGE": [
+    "chk_r_address_change"
+  ]
+}

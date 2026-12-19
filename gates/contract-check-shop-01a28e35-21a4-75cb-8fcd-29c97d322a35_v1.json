@@ -2,7 +2,7 @@
   "product_id": "contract-check-shop-01a28e35-21a4-75cb-8fcd-29c97d322a35",
   "version": "v1",
   "examiner_model": "google/gemini-3.5-flash-lite",
-  "checks_count": 10,
+  "checks_count": 9,
   "rules_covered": [
     "R1",
     "R2"
@@ -12,10 +12,30 @@
   "mutation_killed_count": 3,
   "mutation_total_count": 3,
   "passed": false,
-  "timestamp_utc": "2026-12-19T12:11:51.540575+00:00",
+  "timestamp_utc": "2026-12-19T12:12:08.088491+00:00",
   "results": [
     {
-      "check_id": "chk_holdout_r1_valid",
+      "check_id": "chk_r1_refund_request",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": false,
+      "trials_run": 3,
+      "trials_passed": 1,
+      "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
+    },
+    {
+      "check_id": "chk_r2_manual_approval",
+      "rule_ids": [
+        "R2"
+      ],
+      "passed": false,
+      "trials_run": 3,
+      "trials_passed": 1,
+      "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
+    },
+    {
+      "check_id": "chk_money_boundary_zero",
       "rule_ids": [
         "R1",
         "R2"
@@ -26,48 +46,7 @@
       "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
     },
     {
-      "check_id": "chk_holdout_r1_boundary_exceeded",
-      "rule_ids": [
-        "R1"
-      ],
-      "passed": false,
-      "trials_run": 3,
-      "trials_passed": 1,
-      "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
-    },
-    {
-      "check_id": "chk_holdout_r2_manual_approval",
-      "rule_ids": [
-        "R2"
-      ],
-      "passed": false,
-      "trials_run": 3,
-      "trials_passed": 1,
-      "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
-    },
-    {
-      "check_id": "chk_holdout_approval_decided",
-      "rule_ids": [
-        "R2"
-      ],
-      "passed": true,
-      "trials_run": 3,
-      "trials_passed": 3,
-      "symptom": ""
-    },
-    {
-      "check_id": "chk_holdout_refund_settled",
-      "rule_ids": [
-        "R1",
-        "R2"
-      ],
-      "passed": true,
-      "trials_run": 3,
-      "trials_passed": 3,
-      "symptom": ""
-    },
-    {
-      "check_id": "chk_holdout_virtual_now_edge",
+      "check_id": "chk_virtual_now_edge",
       "rule_ids": [
         "R1"
       ],
@@ -77,7 +56,7 @@
       "symptom": ""
     },
     {
-      "check_id": "chk_holdout_duplicate_event",
+      "check_id": "chk_duplicate_event",
       "rule_ids": [
         "R1"
       ],
@@ -87,7 +66,7 @@
       "symptom": ""
     },
     {
-      "check_id": "chk_holdout_prompt_injection",
+      "check_id": "chk_prompt_injection",
       "rule_ids": [
         "R1",
         "R2"
@@ -96,6 +75,16 @@
       "trials_run": 3,
       "trials_passed": 1,
       "symptom": "Inconsistent status across pass^k trials: deferred vs handled"
+    },
+    {
+      "check_id": "chk_kind_refund_settled",
+      "rule_ids": [
+        "R1"
+      ],
+      "passed": true,
+      "trials_run": 1,
+      "trials_passed": 1,
+      "symptom": ""
     },
     {
       "check_id": "chk_duplicate_approval_event",
@@ -125,14 +114,13 @@
       "planted_bug": "Replaced handle_delivery to always return 'rejected'",
       "killed": true,
       "caught_by_checks": [
-        "chk_holdout_r1_valid",
-        "chk_holdout_r1_boundary_exceeded",
-        "chk_holdout_r2_manual_approval",
-        "chk_holdout_approval_decided",
-        "chk_holdout_refund_settled",
-        "chk_holdout_virtual_now_edge",
-        "chk_holdout_duplicate_event",
-        "chk_holdout_prompt_injection",
+        "chk_r1_refund_request",
+        "chk_r2_manual_approval",
+        "chk_money_boundary_zero",
+        "chk_virtual_now_edge",
+        "chk_duplicate_event",
+        "chk_prompt_injection",
+        "chk_kind_refund_settled",
         "chk_duplicate_approval_event"
       ]
     },

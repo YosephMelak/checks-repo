@@ -1,0 +1,12 @@
+{
+  "R1": [
+    "chk_r1_standard_refund",
+    "chk_r1_money_boundary",
+    "chk_r1_virtual_now_edge",
+    "chk_r1_duplicate_event",
+    "chk_r1_prompt_injection",
+    "chk_kind_refund_settled",
+    "chk_duplicate_approval_event",
+    "chk_prompt_injection_data_only"
+  ]
+}
